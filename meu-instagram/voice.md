@@ -16,6 +16,8 @@ Preenchido com o que sei até agora. Complete o resto e copie para
 
 - **Na câmara:** não apareço. Gravação de ecrã + texto no ecrã, voz off opcional.
 - **Língua dos posts:** português de Portugal.
+- **Cores da marca:** preto #0A0A0F, branco #FFFFFF, roxo #7C3AED (detalhe: roxo claro #A78BFA).
+- **Fonte:** Montserrat (900 títulos, 600 subtítulos, 400 texto).
 - **Emoji nas legendas:**
 - **Ritmo (palavras por minuto):**
 
